@@ -42,7 +42,7 @@ struct ContentView: View {
                 }
             }
         }
-        .onChange(of: isLandscape) { _, landscape in
+        .onChange(of: isLandscape) { landscape in
             vm.setScientificMode(landscape)
         }
         .onAppear {
