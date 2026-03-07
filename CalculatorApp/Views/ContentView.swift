@@ -13,8 +13,8 @@ struct ContentView: View {
     var body: some View {
         GeometryReader { geo in
             ZStack {
-                // Background adapts to Dark/Light via system color
-                Color(uiColor: .systemBackground)
+                // Navy blue background
+                Color(red: 0.0, green: 0.13, blue: 0.28)
                     .ignoresSafeArea()
 
                 VStack(spacing: 0) {
